@@ -4,5 +4,18 @@
   "createdAt": "2026-12-16T14:28:04.745Z",
   "filename": "5eb33f5b-9f6a-4481-8fa7-a3df9bb7a63d.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "9ddd8104-adb5-4060-9867-a2f240444741",
+      "role": "user",
+      "content": "buat game seperti yu gi oh forbiden memories ps1 , dengan database yang sama seperti game ps1, tetapi di buat dengan kartu yang lebih lengkap dan tampilan yang lebih realistis dan 3d",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-16T14:28:56.640Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
